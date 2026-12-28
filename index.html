@@ -5,40 +5,37 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SHAFIU TV</title>
 <style>
-body{margin:0;font-family:Arial;background:#111;color:#fff;text-align:center}
-header{background:#c00;padding:25px}
-.logo{font-size:42px;font-weight:bold;background:#000;display:inline-block;padding:10px 25px;border-radius:15px;border:3px solid #fff}
-.logo span{color:#ff0}
-p{font-size:18px}
-.box{background:#222;margin:15px;padding:20px;border-radius:15px}
-h2{color:#ff0}
-.video{background:#000;padding:40px 10px;border-radius:10px;font-size:20px;margin:10px 0}
-.news{text-align:left;background:#333;padding:15px;border-radius:10px;margin:10px 0}
-a.btn{display:block;background:#25D366;color:#fff;text-decoration:none;font-size:22px;font-weight:bold;padding:18px;margin:20px;border-radius:50px}
-footer{padding:20px;color:#aaa}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;color:#fff;font-family:Arial}
+.feed{height:100vh;overflow-y:scroll;scroll-snap-type:y mandatory}
+.post{height:100vh;scroll-snap-align:start;position:relative}
+video{width:100%;height:100%;object-fit:cover}
+.info{position:absolute;left:15px;bottom:90px;text-shadow:2px 2px 5px #000}
+.info h1{color:#ff0}
+.logo{position:fixed;top:15px;left:15px;z-index:9;background:#c00;padding:8px 15px;border-radius:20px;font-weight:bold}
+.wa{position:fixed;right:15px;bottom:25px;z-index:9;background:#25D366;color:#fff;text-decoration:none;padding:15px;border-radius:50%;font-size:24px}
 </style>
 </head>
 <body>
-<header>
-<div class="logo">SHAFIU <span>TV</span> 📺</div>
-<p>Barka da zuwa SHAFIU TV<br>Labarai, Bidiyoyi da Nishadi</p>
-</header>
+<div class="logo">SHAFIU TV 📺</div>
+<div class="feed">
 
-<div class="box">
-<h2>🎬 Bidiyoyi</h2>
-<div class="video">▶️ Bidiyo na 1<br><small>Zai zo nan bada jimawa ba</small></div>
-<div class="video">▶️ Bidiyo na 2<br><small>Zai zo nan bada jimawa ba</small></div>
+<div class="post">
+<video src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" autoplay muted loop playsinline controls></video>
+<div class="info"><h1>@SHAFIU_TV</h1><p>📰 Labari na 1: Barka da zuwa SHAFIU TV</p></div>
 </div>
 
-<div class="box">
-<h2>📰 Labarai</h2>
-<div class="news"><b>Labari na 1:</b> Barka da zuwa shafin SHAFIU TV na hukuma.</div>
-<div class="news"><b>Labari na 2:</b> Ku ci gaba da bibiyarmu domin sabbin labarai.</div>
-<div class="news"><b>Labari na 3:</b> Za mu rika kawo muku bidiyoyi kullum.</div>
+<div class="post">
+<video src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4" autoplay muted loop playsinline controls></video>
+<div class="info"><h1>@SHAFIU_TV</h1><p>🎬 Bidiyo na 2: Ku yi scroll ku ga na gaba</p></div>
 </div>
 
-<a class="btn" href="https://wa.me/2348141802523">💬 Yi Mana Magana a WhatsApp</a>
+<div class="post">
+<video src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4" autoplay muted loop playsinline controls></video>
+<div class="info"><h1>@SHAFIU_TV</h1><p>📰 Labari na 3: Sabbin labarai na zuwa</p></div>
+</div>
 
-<footer>SHAFIU TV © 2026</footer>
+</div>
+<a class="wa" href="https://wa.me/2348141802523">💬</a>
 </body>
 </html>
